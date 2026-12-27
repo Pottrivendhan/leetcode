@@ -1,11 +1,11 @@
 class Solution {
     public int maxRepeating(String s, String w) {
-        int count = 0;
-        String repeated = w;
-        while (s.contains(repeated)) {
+        int count=0;
+        String tar=w;
+        while(s.contains(tar)){
             count++;
-            repeated += w;
+            tar=tar+w;
         }
-        return count;
+        return count; 
     }
 }
