@@ -1,4 +1,4 @@
-class Solution {
+/*class Solution {
     public int minStartValue(int[] nums) {
         for (int j = 1; j <= 10001; j++) {
             int[] arr = new int[nums.length + 1];
@@ -26,4 +26,18 @@ class Solution {
         }
         return -1;
     }
+}*/
+class Solution {
+    public int minStartValue(int[] nums) {
+        int pre = 0;
+        int minPre = 0;
+
+        for (int num : nums) {
+            pre += num;
+            minPre = Math.min(minPre, pre);
+        }
+
+        return 1 - minPre;
+    }
 }
+
